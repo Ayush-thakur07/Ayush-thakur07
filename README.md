@@ -3,7 +3,9 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:172554,100:2563EB&height=220&section=header&text=AYUSH%20THAKUR&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20IDEAS%20INTO%20REALITY&descAlignY=58&descSize=15" width="100%" />
+
 ### Developer | Problem Solver | Tech Enthusiast
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Java+%7C+Python+%7C+C+Developer;Exploring+Full+Stack+Development;Building+with+React+%26+Modern+Technologies;Exploring+AI+%26+Computer+Vision;Learning+DSA+One+Problem+at+a+Time" alt="Typing SVG" />
 <br/>
 [![GitHub](https://img.shields.io/badge/GitHub-Ayush--thakur07-181717?style=for-the-badge&logo=github)](https://github.com/Ayush-thakur07)
