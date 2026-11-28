@@ -81,7 +81,7 @@ A selection of projects demonstrating my experience across software development,
         <li>Terrain configuration and chunk systems</li>
         <li>Database integration using JDBC and MySQL</li>
       </ul>
-      <a href="https://github.com/Ayush-thakur07">View Repository</a>
+      <a href="https://github.com/Ayush-thakur07/Hill_Rush">View Repository</a>
     </td>
     <td width="50%" valign="top">
       <h3>TalentForge</h3>
