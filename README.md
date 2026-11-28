@@ -4,6 +4,14 @@
 
   <h3>Developer | Software Engineering | Problem Solving</h3>
 
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Ayush--thakur07-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ayush-thakur07)
+[![Email](https://img.shields.io/badge/Email-ayushthe922%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayushthe922@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-thakur-9b6988382/)
+
+</div>
+
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Java+%7C+Python+%7C+C+Developer;Exploring+Full+Stack+Development;Building+with+React+%26+Modern+Technologies;Exploring+AI+%26+Computer+Vision;Learning+DSA+One+Problem+at+a+Time" alt="Typing SVG" />
 </div>
 
