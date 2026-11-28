@@ -13,6 +13,7 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ayush--thakur07-181717?style=for-the-badge&logo=github)](https://github.com/Ayush-thakur07)
+[![Email](https://img.shields.io/badge/Email-ayushthe922%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayushthe922@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ayush-thakur-9b6988382/)
 
 </div>
